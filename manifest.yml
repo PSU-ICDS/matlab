@@ -1,0 +1,11 @@
+---
+name: MATLAB
+category: Interactive Apps
+subcategory: Desktop Applications
+role: batch_connect
+metadata:
+  pintype: Interactive Apps
+description: |
+  Launch a [MATLAB] GUI through a VNC session.
+
+  [MATLAB]: https://www.mathworks.com/products/matlab.html
